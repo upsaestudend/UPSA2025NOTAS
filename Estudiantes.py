@@ -9,7 +9,7 @@ import os
 # 🎯 Configuración inicial
 # ------------------------------
 st.set_page_config(page_title="Cálculo de Notas", layout="centered")
-st.title("📚 Cálculo de la Nota Final del Estudiante (Reglas de Negocio)")
+st.title("📚 Cálculo de la Nota Final del Estudiante")
 
 # ------------------------------
 # 📂 Cargar dataset histórico
